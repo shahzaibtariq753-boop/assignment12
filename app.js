@@ -1,8 +1,8 @@
 // Prompt 1 - first number
-    var num1 = parseFloat(prompt("Enter first number:"));
+    var num1 = parseInt(prompt("Enter first number:"));
 
     // Prompt 2 - second number
-    var num2 = parseFloat(prompt("Enter second number:"));
+    var num2 = parseInt(prompt("Enter second number:"));
 
     // Calculations
     var add = num1 + num2;
@@ -14,4 +14,5 @@
     document.write("Addition: " + add + "<br>");
     document.write("Subtraction: " + sub + "<br>");
     document.write("Multiplication: " + mul + "<br>");
+
     document.write("Division: " + div + "<br>");
